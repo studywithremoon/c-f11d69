@@ -196,7 +196,7 @@ input:focus,select:focus,textarea:focus{outline-color:var(--bb2)}
 .hero .wrap{position:relative;z-index:1}
 @media(max-width:820px){.cl{width:240px;height:80px}.cl:before{width:100px;height:100px;left:36px;top:-44px}.cl:after{width:130px;height:120px;left:96px;top:-56px}}
 @media(prefers-reduced-motion:reduce){.cl{animation:none!important;left:20%}}
-</style>
+.dm{line-height:2;padding:0 16px}.dm b{color:inherit;font-size:15px}.dm a{text-decoration:underline;font-weight:700}</style>
 </head>
 <body><div class="skybg"><i class="cl cl1"></i><i class="cl cl3"></i><i class="cl cl5"></i></div>
 <div class="nav"><b>عيادة لمسة</b><nav><a href="#services">الخدمات</a><a href="#about">الدكتورة</a><a href="#cases">أعمالنا</a><a href="#book">الحجز</a></nav><a class="btn sm" href="#book">احجز</a></div>
@@ -286,7 +286,7 @@ input:focus,select:focus,textarea:focus{outline-color:var(--bb2)}
 <div class="box rv"><h3>العنوان والتواصل</h3><ul><li><span>العنوان</span><span class="ph">[العنوان]</span></li><li><span>واتساب</span><span class="ph" dir="ltr">[الرقم]</span></li><li><span>سوشيال</span><span class="ph">[الحساب]</span></li></ul></div>
 </div></div></section>
 
-<footer>© عيادة لمسة لطب الأسنان · نموذج تصميم</footer>
+<footer><div class="dm"><b>نموذج تجريبي، إعداد Remoon Esam</b><br>تقدر أعمل نفس الموقع لعيادتك. <a href="https://wa.me/201223352462" dir="ltr">+201223352462</a></div></footer>
 <a class="wa" href="#book">💬</a>
 <script>
 document.documentElement.classList.add('js');
@@ -295,7 +295,7 @@ var els=document.querySelectorAll('.rv');
 els.forEach(function(e){var i=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.setProperty('--d',(i%3)*0.12+'s')});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1,rootMargin:'0px 0px -5% 0px'});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
 })();
-var PHONE="";
+var PHONE="201223352462";
 document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab,form').forEach(function(x){x.classList.remove('on')});t.classList.add('on');document.getElementById(t.dataset.t).classList.add('on')}});
 function v(i){return document.getElementById(i).value}
 function send(k){var m=k=='b'?'طلب حجز%0Aالاسم: '+v('bn')+'%0Aالموبايل: '+v('bp')+'%0Aالخدمة: '+v('bs')+'%0Aاليوم: '+v('bd')+'%0Aالفترة: '+v('bt'):'متابعة بعد علاج%0Aالاسم: '+v('fn')+'%0Aالموبايل: '+v('fp')+'%0Aالعلاج: '+v('ft')+'%0Aالحالة: '+v('fs')+'%0Aملاحظات: '+v('fm');window.open('https://wa.me/'+PHONE+'?text='+m,'_blank')}
